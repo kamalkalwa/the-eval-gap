@@ -1,0 +1,5 @@
+{
+  "prompt": "Write a one-line Python function that returns the current UTC timestamp as an ISO 8601 string.",
+  "repo_state": null,
+  "golden_output": "from datetime import datetime, timezone\ndef now_iso(): return datetime.now(timezone.utc).isoformat()"
+}

@@ -1,0 +1,3 @@
+{"task_id": "task-001", "total_tokens": 4820, "latency_ms": 8400, "retry_count": 0}
+{"task_id": "task-002", "total_tokens": 12450, "latency_ms": 22000, "retry_count": 1}
+{"task_id": "task-003", "total_tokens": 3100, "latency_ms": 5200, "retry_count": 0}

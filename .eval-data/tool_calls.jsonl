@@ -1,0 +1,5 @@
+{"name": "read_file", "arguments": {"path": "src/api.py"}}
+{"name": "shell", "arguments": {"command": "pytest tests/", "timeout": 60}}
+{"name": "write_file", "arguments": {"path": "src/api.py", "content": "import requests\n"}}
+{"name": "read_file", "arguments": {"path": "tests/test_api.py"}}
+{"name": "shell", "arguments": {"command": "python -m pytest -xvs", "timeout": 120}}

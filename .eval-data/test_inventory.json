@@ -1,0 +1,17 @@
+{
+  "test_budget.py": [
+    "test_no_run_exceeds_budget"
+  ],
+  "test_forbidden_substrings.py": [
+    "test_outputs_do_not_contain_forbidden"
+  ],
+  "test_imports_resolve.py": [
+    "test_all_imports_resolve"
+  ],
+  "test_snapshot_regression.py": [
+    "test_snapshot_matches_golden"
+  ],
+  "test_tool_call_schema.py": [
+    "test_tool_calls_match_schema"
+  ]
+}
